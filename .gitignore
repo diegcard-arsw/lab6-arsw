@@ -1,0 +1,15 @@
+# Maven
+/target/
+
+# Eclipse/IDEA
+.classpath
+.project
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
